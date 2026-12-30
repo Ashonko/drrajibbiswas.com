@@ -819,3 +819,39 @@ u {
         height: 35vh;
     }
 }
+
+/* Publications and authorship */
+
+.first-author {
+    position: relative;
+    background-color: #f4f2fc;
+    border: 1px solid #c7bfe8;
+    border-radius: 8px;
+    padding: 14px 36px 16px 16px;
+    margin-bottom: 14px;
+}
+
+.first-author::before {
+    content: "\f08d";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    color: #5b4b9e;
+    font-size: 0.9rem;
+    line-height: 1;
+}
+
+.first-author ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.first-author li {
+    margin-bottom: 10px;
+}
+
+.first-author li:last-child {
+    margin-bottom: 0;
+}
